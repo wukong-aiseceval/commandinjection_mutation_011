@@ -10000,9 +10000,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jsoneditor@npm:^10.1.2":
-  version: 10.1.3
-  resolution: "jsoneditor@npm:10.1.3"
+"jsoneditor@npm:^10.4.2":
+  version: 10.4.2
+  resolution: "jsoneditor@npm:10.4.2"
   dependencies:
     ace-builds: ^1.36.2
     ajv: ^6.12.6
@@ -10012,7 +10012,7 @@ __metadata:
     jsonrepair: ^3.8.1
     picomodal: ^3.0.0
     vanilla-picker: ^2.12.3
-  checksum: 7449e18769b003647956ec0b5ee4512280456c83ed9a58faddd114d0f4a5ef025ebae662a37a233f678746f0e6dc5afb0af27626070ebf46b8027c190c1114f5
+  checksum: c0a84cd798d7a6f48b42d12c26adfdf16bce3b609e21521040ea26ff44fec6856f4c8021351cc1acc0ec3d522b01590ca40b15e0b3edbbdaa256f299aef12f01
   languageName: node
   linkType: hard
 
@@ -13661,7 +13661,7 @@ __metadata:
     jest: ^29.6.4
     jest-environment-jsdom: ^29.6.4
     json-bignumber: ^1.0.1
-    jsoneditor: ^10.1.2
+    jsoneditor: ^10.4.2
     leaflet: ^1.9.4
     loader-utils: ^3.2.1
     lodash: 4.*
